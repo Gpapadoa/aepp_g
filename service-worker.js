@@ -55,6 +55,8 @@ self.addEventListener("install", function(event) {
       })
       .then(function() {
         console.log('WORKER: install completed');
+        // Η νέα έκδοση ενεργοποιείται αμέσως, χωρίς να χρειάζεται να κλείσουν όλες οι καρτέλες.
+        return self.skipWaiting();
       })
   );
 });
@@ -204,6 +206,8 @@ self.addEventListener("activate", function(event) {
       })
       .then(function() {
         console.log('WORKER: activate completed.');
+        // Αναλαμβάνει αμέσως τις ανοιχτές σελίδες.
+        return self.clients.claim();
       })
   );
 });

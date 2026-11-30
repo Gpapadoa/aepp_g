@@ -172,6 +172,16 @@ function manageLongCodeBlocks($slide) {
 
 function registerServiceWorker() {
 	if ('serviceWorker' in navigator) {
+		// Όταν ενεργοποιηθεί νέα έκδοση της παρουσίασης, ανανεώνουμε μία φορά τη σελίδα,
+		// ώστε να εμφανιστεί το νέο περιεχόμενο (και όχι το παλιό από την cache).
+		if (navigator.serviceWorker.controller) {
+			var reloaded = false;
+			navigator.serviceWorker.addEventListener('controllerchange', function () {
+				if (reloaded) { return; }
+				reloaded = true;
+				window.location.reload();
+			});
+		}
 		console.log('CLIENT: service worker registration in progress.');
 		navigator.serviceWorker
 			.register('./service-worker.js')
