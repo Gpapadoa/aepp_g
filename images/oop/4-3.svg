@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1015.9678125 445" width="1015.9678125" height="445" font-family="Open Sans, Arial, sans-serif" font-size="14">
+<rect width="100%" height="100%" fill="white"/>
+<line x1="507.98390625" y1="240" x2="102.07578125" y2="310" stroke="#999" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="507.98390625" y1="240" x2="309.4271875" y2="310" stroke="#999" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="507.98390625" y1="240" x2="513.4992187500001" y2="310" stroke="#999" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="507.98390625" y1="240" x2="707.0954687500001" y2="310" stroke="#999" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="507.98390625" y1="240" x2="908.9315625" y2="310" stroke="#999" stroke-width="1.2" stroke-dasharray="5,4"/>
+<rect x="463.33109375000004" y="20" width="89.305625" height="220" fill="white" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<rect x="463.33109375000004" y="20" width="89.305625" height="29" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<text x="507.98390625" y="39" text-anchor="middle" font-weight="bold">Σκύλος</text>
+<text x="471.33109375000004" y="68">Όνομα:</text>
+<text x="471.33109375000004" y="87">Ράτσα:</text>
+<text x="471.33109375000004" y="106">Μέγεθος:</text>
+<text x="471.33109375000004" y="125">Ηλικία:</text>
+<text x="471.33109375000004" y="144">Χρώμα:</text>
+<line x1="463.33109375000004" y1="154" x2="552.63671875" y2="154" stroke="#2e7d32" stroke-width="1"/>
+<text x="471.33109375000004" y="173" font-style="italic">Τρώω()</text>
+<text x="471.33109375000004" y="192" font-style="italic">Κοιμάμαι()</text>
+<text x="471.33109375000004" y="211" font-style="italic">Κάθομαι()</text>
+<text x="471.33109375000004" y="230" font-style="italic">Τρέχω()</text>
+<rect x="20" y="310" width="164.1515625" height="115" fill="white" stroke="#1565c0" stroke-width="1.5" rx="3"/>
+<rect x="20" y="310" width="164.1515625" height="29" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5" rx="3"/>
+<text x="102.07578125" y="329" text-anchor="middle" font-weight="bold">Κάντι</text>
+<text x="28" y="358">Ράτσα: Τσιουάουα</text>
+<text x="28" y="377">Μέγεθος: Πολύ μικρό</text>
+<text x="28" y="396">Ηλικία: 1 έτους</text>
+<text x="28" y="415">Χρώμα: Καφέ</text>
+<rect x="202.1515625" y="310" width="214.55125" height="115" fill="white" stroke="#1565c0" stroke-width="1.5" rx="3"/>
+<rect x="202.1515625" y="310" width="214.55125" height="29" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5" rx="3"/>
+<text x="309.4271875" y="329" text-anchor="middle" font-weight="bold">Σούγκαρ</text>
+<text x="210.1515625" y="358">Ράτσα: Γουέστ Χάιλαντ Τεριέ</text>
+<text x="210.1515625" y="377">Μέγεθος: Μικρό</text>
+<text x="210.1515625" y="396">Ηλικία: 6 μηνών</text>
+<text x="210.1515625" y="415">Χρώμα: Άσπρο</text>
+<rect x="434.70281250000005" y="310" width="157.5928125" height="115" fill="white" stroke="#1565c0" stroke-width="1.5" rx="3"/>
+<rect x="434.70281250000005" y="310" width="157.5928125" height="29" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5" rx="3"/>
+<text x="513.4992187500001" y="329" text-anchor="middle" font-weight="bold">Μπρούνο</text>
+<text x="442.70281250000005" y="358">Ράτσα: Σέτλαντ</text>
+<text x="442.70281250000005" y="377">Μέγεθος: Μεσαίο</text>
+<text x="442.70281250000005" y="396">Ηλικία: 4 ετών</text>
+<text x="442.70281250000005" y="415">Χρώμα: Άσπρο-Καφέ</text>
+<rect x="610.2956250000001" y="310" width="193.59968750000002" height="115" fill="white" stroke="#1565c0" stroke-width="1.5" rx="3"/>
+<rect x="610.2956250000001" y="310" width="193.59968750000002" height="29" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5" rx="3"/>
+<text x="707.0954687500001" y="329" text-anchor="middle" font-weight="bold">Γκρέις</text>
+<text x="618.2956250000001" y="358">Ράτσα: Γκόλντεν Ριτρίβερ</text>
+<text x="618.2956250000001" y="377">Μέγεθος: Μεγάλο</text>
+<text x="618.2956250000001" y="396">Ηλικία: 3 ετών</text>
+<text x="618.2956250000001" y="415">Χρώμα: Χρυσό</text>
+<rect x="821.8953125" y="310" width="174.07250000000002" height="115" fill="white" stroke="#1565c0" stroke-width="1.5" rx="3"/>
+<rect x="821.8953125" y="310" width="174.07250000000002" height="29" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5" rx="3"/>
+<text x="908.9315625" y="329" text-anchor="middle" font-weight="bold">Ρούντυ</text>
+<text x="829.8953125" y="358">Ράτσα: Γκρέιτ Ντέιν</text>
+<text x="829.8953125" y="377">Μέγεθος: Πολύ μεγάλο</text>
+<text x="829.8953125" y="396">Ηλικία: 3 ετών</text>
+<text x="829.8953125" y="415">Χρώμα: Μαύρο-Άσπρο</text>
+</svg>

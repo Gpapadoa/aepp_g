@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 923.7662499999999 240" width="923.7662499999999" height="240" font-family="Open Sans, Arial, sans-serif" font-size="14">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="20" y="20" width="198.551875" height="29" fill="white" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<rect x="20" y="20" width="198.551875" height="29" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<text x="119.2759375" y="39" text-anchor="middle" font-weight="bold">Κατάστημα Κατοικίδιων</text>
+<rect x="248.551875" y="20" width="132.8153125" height="29" fill="white" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<rect x="248.551875" y="20" width="132.8153125" height="29" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<text x="314.95953125" y="39" text-anchor="middle" font-weight="bold">Κατοικίδιο Ζώο</text>
+<rect x="411.3671875" y="20" width="159.1828125" height="29" fill="white" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<rect x="411.3671875" y="20" width="159.1828125" height="29" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<text x="490.95859375" y="39" text-anchor="middle" font-weight="bold">Ιστορικό Εμβολίων</text>
+<rect x="600.55" y="20" width="174.9171875" height="29" fill="white" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<rect x="600.55" y="20" width="174.9171875" height="29" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<text x="688.0085937499999" y="39" text-anchor="middle" font-weight="bold">Φίλος του Ανθρώπου</text>
+<rect x="805.4671874999999" y="20" width="98.2990625" height="29" fill="white" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<rect x="805.4671874999999" y="20" width="98.2990625" height="29" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<text x="854.6167187499999" y="39" text-anchor="middle" font-weight="bold">Μικροτσίπ</text>
+<rect x="60" y="100" width="69.2815625" height="29" fill="white" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<rect x="60" y="100" width="69.2815625" height="29" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<text x="94.64078125" y="119" text-anchor="middle" font-weight="bold">Σκύλος</text>
+<rect x="189.2815625" y="100" width="51.526562500000004" height="29" fill="white" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<rect x="189.2815625" y="100" width="51.526562500000004" height="29" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<text x="215.04484375" y="119" text-anchor="middle" font-weight="bold">Γάτα</text>
+<rect x="300.808125" y="100" width="62.822187500000005" height="29" fill="white" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<rect x="300.808125" y="100" width="62.822187500000005" height="29" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<text x="332.21921875000004" y="119" text-anchor="middle" font-weight="bold">Πτηνό</text>
+<rect x="423.63031250000006" y="100" width="53.82875" height="29" fill="white" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<rect x="423.63031250000006" y="100" width="53.82875" height="29" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<text x="450.54468750000007" y="119" text-anchor="middle" font-weight="bold">Ψάρι</text>
+<rect x="20" y="180" width="80.80906250000001" height="29" fill="white" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<rect x="20" y="180" width="80.80906250000001" height="29" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<text x="60.404531250000005" y="199" text-anchor="middle" font-weight="bold">Ιθαγενές</text>
+<rect x="140.8090625" y="180" width="76.9334375" height="29" fill="white" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<rect x="140.8090625" y="180" width="76.9334375" height="29" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<text x="179.27578125000002" y="199" text-anchor="middle" font-weight="bold">Εξωτικό</text>
+<rect x="257.7425" y="180" width="78.374375" height="29" fill="white" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<rect x="257.7425" y="180" width="78.374375" height="29" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<text x="296.9296875" y="199" text-anchor="middle" font-weight="bold">Τροπικό</text>
+<rect x="376.116875" y="180" width="99.59093750000001" height="29" fill="white" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<rect x="376.116875" y="180" width="99.59093750000001" height="29" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<text x="425.91234375" y="199" text-anchor="middle" font-weight="bold">Θαλασσινό</text>
+</svg>

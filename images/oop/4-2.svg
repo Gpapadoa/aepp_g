@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000.2203125 695" width="1000.2203125" height="695" font-family="Open Sans, Arial, sans-serif" font-size="14">
+<rect width="100%" height="100%" fill="white"/>
+<line x1="240.91125000000002" y1="60" x2="350.91125" y2="60" stroke="#555" stroke-width="1.5"/>
+<text x="295.91125" y="54.0" text-anchor="middle" fill="#b71c1c" font-style="italic" paint-order="stroke" stroke="white" stroke-width="4">παραγγελία</text>
+<line x1="485.548125" y1="278" x2="485.548125" y2="368" stroke="#555" stroke-width="1.5"/>
+<text x="493.548125" y="328.0" text-anchor="start" fill="#b71c1c" font-style="italic" paint-order="stroke" stroke="white" stroke-width="4">συνεργασία</text>
+<line x1="612.56625" y1="428" x2="722.56625" y2="428" stroke="#555" stroke-width="1.5"/>
+<text x="667.56625" y="416" text-anchor="middle" fill="#b71c1c" font-style="italic" paint-order="stroke" stroke="white" stroke-width="4">ανάθεση</text>
+<text x="667.56625" y="433" text-anchor="middle" fill="#b71c1c" font-style="italic" paint-order="stroke" stroke="white" stroke-width="4">ανθοδεσίας</text>
+<line x1="612.56625" y1="388" x2="722.56625" y2="220" stroke="#555" stroke-width="1.5"/>
+<text x="673.56625" y="338" text-anchor="middle" fill="#b71c1c" font-style="italic" paint-order="stroke" stroke="white" stroke-width="4">ανάθεση</text>
+<text x="673.56625" y="355" text-anchor="middle" fill="#b71c1c" font-style="italic" paint-order="stroke" stroke="white" stroke-width="4">παράδοσης</text>
+<polyline points="955.2203125,50 980.2203125,50 980.2203125,675 129.87593750000002,675 129.87593750000002,493" fill="none" stroke="#555" stroke-width="1.5"/>
+<text x="555.048125" y="669" text-anchor="middle" fill="#b71c1c" font-style="italic">παράδοση</text>
+<rect x="20" y="20" width="220.91125000000002" height="125" fill="white" stroke="#1565c0" stroke-width="1.5" rx="3"/>
+<rect x="20" y="20" width="220.91125000000002" height="29" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5" rx="3"/>
+<text x="130.455625" y="39" text-anchor="middle" font-weight="bold">Μαμά (Πελάτης)</text>
+<text x="28" y="68">Όνομα: Μαρία</text>
+<text x="28" y="87">Επώνυμο: Πέτρου</text>
+<text x="28" y="106">Διεύθυνση: Λαυρίου 2, Αθήνα</text>
+<line x1="20" y1="116" x2="240.91125000000002" y2="116" stroke="#1565c0" stroke-width="1"/>
+<text x="28" y="135" font-style="italic">ΚάνειΠαραγγελία()</text>
+<rect x="350.91125" y="20" width="269.27375" height="258" fill="white" stroke="#1565c0" stroke-width="1.5" rx="3"/>
+<rect x="350.91125" y="20" width="269.27375" height="29" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5" rx="3"/>
+<text x="485.548125" y="39" text-anchor="middle" font-weight="bold">Γιώργος (Ανθοπώλης)</text>
+<text x="358.91125" y="68">Επωνυμία: Φλόρα ΕΠΕ</text>
+<text x="358.91125" y="87">Όνομα Ιδιοκτήτη: Γιώργος</text>
+<text x="358.91125" y="106">Επώνυμο Ιδιοκτήτη: Παπαδόπουλος</text>
+<text x="358.91125" y="125">Διεύθυνση: Πηνειού 120, Αθήνα</text>
+<text x="358.91125" y="144">ΑΦΜ: 999888777</text>
+<text x="358.91125" y="163">Τηλέφωνο: 2101234567</text>
+<text x="358.91125" y="182">Email: info@flora.gr</text>
+<text x="358.91125" y="201">Τραπεζικός Λογαριασμός: GR111222</text>
+<text x="358.91125" y="220">Κωδ Δικ Συν: WorldWideFlower157</text>
+<line x1="350.91125" y1="230" x2="620.185" y2="230" stroke="#1565c0" stroke-width="1"/>
+<text x="358.91125" y="249" font-style="italic">ΔέχεταιΠαραγγελία()</text>
+<text x="358.91125" y="268" font-style="italic">ΖητάΣυνεργασία()</text>
+<rect x="20" y="368" width="219.751875" height="125" fill="white" stroke="#1565c0" stroke-width="1.5" rx="3"/>
+<rect x="20" y="368" width="219.751875" height="29" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5" rx="3"/>
+<text x="129.87593750000002" y="387" text-anchor="middle" font-weight="bold">Άννα (Πελάτης)</text>
+<text x="28" y="416">Όνομα: Άννα</text>
+<text x="28" y="435">Επώνυμο: Γεωργίου</text>
+<text x="28" y="454">Διεύθυνση: Μοντάνα 4, Ρώμη</text>
+<line x1="20" y1="464" x2="239.751875" y2="464" stroke="#1565c0" stroke-width="1"/>
+<text x="28" y="483" font-style="italic">ΠαραλαμβάνειΑνθοδέσμη()</text>
+<rect x="350.91125" y="368" width="261.655" height="277" fill="white" stroke="#1565c0" stroke-width="1.5" rx="3"/>
+<rect x="350.91125" y="368" width="261.655" height="29" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5" rx="3"/>
+<text x="481.73875" y="387" text-anchor="middle" font-weight="bold">Τζιοβάνι (Ανθοπώλης)</text>
+<text x="358.91125" y="416">Επωνυμία: Φιόρι ΟΕ</text>
+<text x="358.91125" y="435">Όνομα Ιδιοκτήτη: Τζιοβάνι</text>
+<text x="358.91125" y="454">Επώνυμο Ιδιοκτήτη: Λορέτο</text>
+<text x="358.91125" y="473">Διεύθυνση: Ρικολέτο 43, Ρώμη</text>
+<text x="358.91125" y="492">ΑΦΜ: 333444555</text>
+<text x="358.91125" y="511">Τηλέφωνο: 062345678</text>
+<text x="358.91125" y="530">Email: info@fiori.it</text>
+<text x="358.91125" y="549">Τραπεζικός Λογαριασμός: IT556677</text>
+<text x="358.91125" y="568">Κωδ Δικ Συν: WorldWideFlower34</text>
+<line x1="350.91125" y1="578" x2="612.56625" y2="578" stroke="#1565c0" stroke-width="1"/>
+<text x="358.91125" y="597" font-style="italic">ΑποδέχεταιΣυνεργασία()</text>
+<text x="358.91125" y="616" font-style="italic">ΑναθέτειΑνθοδεσία()</text>
+<text x="358.91125" y="635" font-style="italic">ΑναθέτειΠαράδοση()</text>
+<rect x="722.56625" y="368" width="224.7371875" height="239" fill="white" stroke="#1565c0" stroke-width="1.5" rx="3"/>
+<rect x="722.56625" y="368" width="224.7371875" height="29" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5" rx="3"/>
+<text x="834.93484375" y="387" text-anchor="middle" font-weight="bold">Αντόνιο (Ανθοδέτης)</text>
+<text x="730.56625" y="416">Επωνυμία: Κρεατσιόνε ΕΠΕ</text>
+<text x="730.56625" y="435">Όνομα Ιδιοκτήτη: Αντόνιο</text>
+<text x="730.56625" y="454">Επώνυμο Ιδιοκτήτη: Περότι</text>
+<text x="730.56625" y="473">Διεύθυνση: Κολοσέο 10, Ρώμη</text>
+<text x="730.56625" y="492">ΑΦΜ: 121212121</text>
+<text x="730.56625" y="511">Τηλέφωνο: 069876543</text>
+<text x="730.56625" y="530">Email: info@creazzione.it</text>
+<text x="730.56625" y="549">Ειδικότητα: Ανθοδέσμες</text>
+<text x="730.56625" y="568">Ωριαία Αμοιβή: 20</text>
+<line x1="722.56625" y1="578" x2="947.3034375" y2="578" stroke="#1565c0" stroke-width="1"/>
+<text x="730.56625" y="597" font-style="italic">ΕτοιμάζειΑνθοδέσμη()</text>
+<rect x="722.56625" y="20" width="232.6540625" height="220" fill="white" stroke="#1565c0" stroke-width="1.5" rx="3"/>
+<rect x="722.56625" y="20" width="232.6540625" height="29" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5" rx="3"/>
+<text x="838.89328125" y="39" text-anchor="middle" font-weight="bold">Πέπε (Ταχυμεταφορέας)</text>
+<text x="730.56625" y="68">Επωνυμία: Ράπιντο ΟΕ</text>
+<text x="730.56625" y="87">Όνομα Ιδιοκτήτη: Πέπε</text>
+<text x="730.56625" y="106">Επώνυμο Ιδιοκτήτη: Σαλτόνι</text>
+<text x="730.56625" y="125">Διεύθυνση: Καρακόλε 67, Ρώμη</text>
+<text x="730.56625" y="144">ΑΦΜ: 454545456</text>
+<text x="730.56625" y="163">Τηλέφωνο: 067895674</text>
+<text x="730.56625" y="182">Email: info@rapido.it</text>
+<text x="730.56625" y="201">Τύπος: Πόρτα-Πόρτα</text>
+<line x1="722.56625" y1="211" x2="955.2203125" y2="211" stroke="#1565c0" stroke-width="1"/>
+<text x="730.56625" y="230" font-style="italic">ΠαραδίδειΑνθοδέσμη()</text>
+</svg>

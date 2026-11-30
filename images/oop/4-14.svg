@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 502.93625000000003 341" width="502.93625000000003" height="341" font-family="Open Sans, Arial, sans-serif" font-size="14">
+<rect width="100%" height="100%" fill="white"/>
+<line x1="222.8153125" y1="70" x2="382.8153125" y2="70" stroke="#555" stroke-width="1.5"/>
+<text x="302.8153125" y="64.0" text-anchor="middle" fill="#b71c1c" font-style="italic" paint-order="stroke" stroke="white" stroke-width="4">διαμένει</text>
+<polygon points="156.40765625,183 147.40765625,197 165.40765625,197" fill="white" stroke="#555" stroke-width="1.5"/>
+<line x1="156.40765625" y1="197" x2="156.40765625" y2="225" stroke="#555" stroke-width="1.5"/>
+<line x1="86.91859375" y1="225" x2="225.89671875" y2="225" stroke="#555" stroke-width="1.5"/>
+<line x1="86.91859375" y1="225" x2="86.91859375" y2="263" stroke="#555" stroke-width="1.5"/>
+<line x1="225.89671875" y1="225" x2="225.89671875" y2="263" stroke="#555" stroke-width="1.5"/>
+<rect x="90" y="20" width="132.8153125" height="163" fill="white" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<rect x="90" y="20" width="132.8153125" height="29" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<text x="156.40765625" y="39" text-anchor="middle" font-weight="bold">Κατοικίδιο Ζώο</text>
+<text x="98" y="68">Όνομα:</text>
+<text x="98" y="87">Ράτσα:</text>
+<text x="98" y="106">Μέγεθος:</text>
+<text x="98" y="125">Ηλικία:</text>
+<text x="98" y="144">Χρώμα:</text>
+<line x1="90" y1="154" x2="222.8153125" y2="154" stroke="#2e7d32" stroke-width="1"/>
+<text x="98" y="173" font-style="italic">ΉχοςΖώου()</text>
+<rect x="382.8153125" y="20" width="100.12093750000001" height="153" fill="white" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<rect x="382.8153125" y="20" width="100.12093750000001" height="29" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<text x="432.87578125" y="39" text-anchor="middle" font-weight="bold">Σπίτι</text>
+<text x="390.8153125" y="68">Οδός:</text>
+<text x="390.8153125" y="87">Αριθμός:</text>
+<text x="390.8153125" y="106">Περιοχή:</text>
+<text x="390.8153125" y="125">ΤΚ:</text>
+<text x="390.8153125" y="144">Όροφος:</text>
+<text x="390.8153125" y="163">Διαμέρισμα:</text>
+<rect x="37.42953125" y="263" width="98.978125" height="58" fill="white" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<rect x="37.42953125" y="263" width="98.978125" height="29" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<text x="86.91859375" y="282" text-anchor="middle" font-weight="bold">Σκύλος</text>
+<text x="45.42953125" y="311" font-style="italic">ΉχοςΖώου()</text>
+<rect x="176.40765625" y="263" width="98.978125" height="58" fill="white" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<rect x="176.40765625" y="263" width="98.978125" height="29" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<text x="225.89671875" y="282" text-anchor="middle" font-weight="bold">Γάτα</text>
+<text x="184.40765625" y="311" font-style="italic">ΉχοςΖώου()</text>
+</svg>

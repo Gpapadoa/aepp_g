@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 674.3909375000001 222" width="674.3909375000001" height="222" font-family="Open Sans, Arial, sans-serif" font-size="14">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="20" y="20" width="178.1303125" height="182" fill="white" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<rect x="20" y="20" width="178.1303125" height="29" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<text x="109.06515625" y="39" text-anchor="middle" font-weight="bold">Τρίγωνο</text>
+<text x="28" y="68">Ύψος:</text>
+<text x="28" y="87">Βάση:</text>
+<text x="28" y="106">Σημείο Χ:</text>
+<text x="28" y="125">Σημείο Υ:</text>
+<text x="28" y="144">Χρώμα:</text>
+<line x1="20" y1="154" x2="198.1303125" y2="154" stroke="#2e7d32" stroke-width="1"/>
+<text x="28" y="173" font-style="italic">ΥπολογισμόςΕμβαδού()</text>
+<text x="28" y="192" font-style="italic">ΑλλαγήΧρώματος()</text>
+<rect x="248.1303125" y="20" width="178.1303125" height="182" fill="white" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<rect x="248.1303125" y="20" width="178.1303125" height="29" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<text x="337.19546875000003" y="39" text-anchor="middle" font-weight="bold">Παραλληλόγραμμο</text>
+<text x="256.1303125" y="68">Ύψος:</text>
+<text x="256.1303125" y="87">Πλάτος:</text>
+<text x="256.1303125" y="106">Σημείο Χ:</text>
+<text x="256.1303125" y="125">Σημείο Υ:</text>
+<text x="256.1303125" y="144">Χρώμα:</text>
+<line x1="248.1303125" y1="154" x2="426.260625" y2="154" stroke="#2e7d32" stroke-width="1"/>
+<text x="256.1303125" y="173" font-style="italic">ΥπολογισμόςΕμβαδού()</text>
+<text x="256.1303125" y="192" font-style="italic">ΑλλαγήΧρώματος()</text>
+<rect x="476.260625" y="20" width="178.1303125" height="163" fill="white" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<rect x="476.260625" y="20" width="178.1303125" height="29" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" rx="3"/>
+<text x="565.32578125" y="39" text-anchor="middle" font-weight="bold">Κύκλος</text>
+<text x="484.260625" y="68">Ακτίνα:</text>
+<text x="484.260625" y="87">Σημείο Χ:</text>
+<text x="484.260625" y="106">Σημείο Υ:</text>
+<text x="484.260625" y="125">Χρώμα:</text>
+<line x1="476.260625" y1="135" x2="654.3909375000001" y2="135" stroke="#2e7d32" stroke-width="1"/>
+<text x="484.260625" y="154" font-style="italic">ΥπολογισμόςΕμβαδού()</text>
+<text x="484.260625" y="173" font-style="italic">ΑλλαγήΧρώματος()</text>
+</svg>
