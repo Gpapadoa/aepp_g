@@ -513,3 +513,17 @@ img {
 	}
 }
 
+.expr-list.one-col {
+	grid-template-columns: 1fr;
+	gap: 12px;
+}
+
+.big-code .remark-code {
+	font-size: 22px;
+	line-height: 1.5;
+}
+
+.code-medium .remark-code {
+	font-size: 17px;
+	line-height: 1.35;
+}

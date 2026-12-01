@@ -111,3 +111,52 @@ td.ok {
 td.bad {
 	color: #c62828;
 }
+
+span.ok { color: #2e7d32; }
+span.bad { color: #c62828; }
+
+h3 {
+	font-weight: normal;
+	color: #444;
+	margin-bottom: 4px;
+}
+
+pre {
+	background: #f7f7f7;
+	border: 1px solid #e3e3e3;
+	border-radius: 4px;
+	padding: 10px 14px;
+	font-family: Consolas, 'Courier New', monospace;
+	font-size: 15px;
+	line-height: 1.45;
+	overflow-x: auto;
+}
+
+table.trace {
+	width: auto;
+}
+
+	table.trace td, table.trace th {
+		text-align: center;
+		min-width: 60px;
+		border: 1px solid #ddd;
+	}
+
+	table.trace td:first-child {
+		text-align: left;
+	}
+
+.screen {
+	background: #222;
+	color: #e8e8e8;
+	font-family: Consolas, 'Courier New', monospace;
+	padding: 10px 14px;
+	border-radius: 4px;
+	display: inline-block;
+	min-width: 220px;
+	margin: 4px 0 10px;
+}
+
+.answer {
+	font-size: 18px;
+}
