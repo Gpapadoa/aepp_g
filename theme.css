@@ -371,7 +371,7 @@ img {
 	gap: 22px 40px;
 	align-items: center;
 	margin: 30px 0 0 20px;
-	font-size: 22px;
+	font-size: 20px;
 }
 
 	.math-grid > div {
@@ -433,7 +433,7 @@ img {
 	}
 
 	.expr-list .remark-inline-code {
-		font-size: 20px;
+		font-size: 18px;
 	}
 
 /* Κουμπιά-σύνδεσμοι (βιβλίο, λύσεις) */
@@ -516,11 +516,6 @@ img {
 .expr-list.one-col {
 	grid-template-columns: 1fr;
 	gap: 12px;
-}
-
-.big-code .remark-code {
-	font-size: 22px;
-	line-height: 1.5;
 }
 
 .code-medium .remark-code {
