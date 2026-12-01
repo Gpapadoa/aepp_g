@@ -7,7 +7,7 @@ console.log('WORKER: executing.');
 /* A version number is useful when updating the worker logic,
    allowing you to remove outdated cache entries during the update.
 */
-var sha = '40fb51997317e28e9aca5b5dd016987cd03445d7';
+var sha = '6f1b71d02698430b41066de48f35d78421ab4d29';
 var version = sha.slice(0, 8) + '::';
 
 /* These resources will be downloaded and cached by the service worker
