@@ -1019,27 +1019,6 @@ y <- 2^x   !Το y πρέπει να δηλωθεί στις πραγματικ�
 ```
 
 ---
-### Παραδείγματα (Ασπρο βιβλίο Οδηγός)
-
-<img width="948" height="192" alt="image" src="https://github.com/user-attachments/assets/36052910-9c94-457a-ab40-262daca487b1" />
-
-.footnote[
-  [ΑΕΠΠ - Βιβλίο Οδηγός, §2.1, σελ.131](books/22-0259.pdf#page=10)
-]
----
-layout: true
-
----
-### Παραδείγματα (Ασπρο βιβλίο Οδηγός)
-
-Λύσεις:
-<img width="958" height="576" alt="image" src="https://github.com/user-attachments/assets/60d42fc3-21e1-404a-ac00-e1e6d057c90c" />
-
-.footnote[
-  [ΑΕΠΠ - Βιβλίο Οδηγός, §2.1, σελ.131](books/22-0259.pdf#page=10)
-]
----
-layout: true
 
 ### Παραδείγματα (Θέματα Πανελλαδικών)
 
@@ -1056,6 +1035,27 @@ layout: true
   - Αριθμητική έκφραση σε ΓΛΩΣΣΑ
 - [2025 επαν. / Θέμα Α2][themata_epan_2025] ([Λύσεις][lyseis_epan_2025])
   - Αριθμητική έκφραση σε ΓΛΩΣΣΑ
+
+---
+
+### Παραδείγματα (Ασπρο βιβλίο Οδηγός)
+
+<img width="948" height="192" alt="image" src="https://github.com/user-attachments/assets/36052910-9c94-457a-ab40-262daca487b1" />
+
+.footnote[
+  [ΑΕΠΠ - Βιβλίο Οδηγός, §2.1, σελ.131](books/22-0259.pdf#page=10)
+]
+
+---
+
+### Παραδείγματα (Ασπρο βιβλίο Οδηγός)
+
+Λύσεις:
+<img width="958" height="576" alt="image" src="https://github.com/user-attachments/assets/60d42fc3-21e1-404a-ac00-e1e6d057c90c" />
+
+.footnote[
+  [ΑΕΠΠ - Βιβλίο Οδηγός, §2.1, σελ.131](books/22-0259.pdf#page=10)
+]
 
 ---
 layout: true
