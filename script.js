@@ -4,6 +4,7 @@ $(function() {
 	'use scrict';
 
 	remark.highlighter.engine.registerLanguage('γλώσσα', glossa);
+	remark.highlighter.engine.registerLanguage('αλγόριθμος', algorithmos);
 
 	var slideshow = remark.create({
 		sourceUrl: 'presentation.md',
