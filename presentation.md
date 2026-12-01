@@ -1020,6 +1020,57 @@ y <- 2^x   !Το y πρέπει να δηλωθεί στις πραγματικ�
 
 ---
 
+### Παραδείγματα (Άσπρο βιβλίο Οδηγός)
+
+Να γραφούν οι παρακάτω αριθμητικές εκφράσεις σε «ΓΛΩΣΣΑ», λαμβάνοντας υπόψη τη σειρά προτεραιότητας εκτέλεσης των πράξεων:
+
+<div class="math-grid">
+<div><span class="num">1)</span> <span class="tex">α+10</span></div>
+<div><span class="num">2)</span> <span class="tex">1/2α^3</span></div>
+<div><span class="num">3)</span> <span class="tex">\dfrac{3χ+2ψ}{α-β}</span></div>
+<div><span class="num">4)</span> <span class="tex">2\,\text{ημ}ψ</span></div>
+<div><span class="num">5)</span> <span class="tex">2+3χ+\dfrac{3}{ψ}</span></div>
+<div><span class="num">6)</span> <span class="tex">2\,\dfrac{2χ+3}{2*ψ}</span></div>
+<div><span class="num">7)</span> <span class="tex">\dfrac{9}{8+χ}+\sqrt{β+8}</span></div>
+<div><span class="num">8)</span> <span class="tex">\dfrac{χ+ψ}{\sqrt{7+χ}}</span></div>
+<div><span class="num">9)</span> <span class="tex">\lvert α\rvert+\dfrac{χ+9}{10}\,α</span></div>
+<div><span class="num">10)</span> <span class="tex">\sqrt{α^2+β^2}</span></div>
+</div>
+
+.footnote[
+  [ΑΕΠΠ - Παράρτημα Α - Οδηγίες Μελέτης Μαθητή, §1.5, σελ.13](books/22-0278.pdf#page=14)
+]
+
+---
+
+### Παραδείγματα (Άσπρο βιβλίο Οδηγός) - Λύση
+
+<div class="math-solutions-wrap">
+<table class="math-solutions">
+<tr><td class="num">1)</td><td><span class="tex">α+10</span></td><td><code class="remark-inline-code">α+10</code></td></tr>
+<tr><td class="num">2)</td><td><span class="tex">1/2α^3</span></td><td><code class="remark-inline-code">1/2*α^3</code></td></tr>
+<tr><td class="num">3)</td><td><span class="tex">\dfrac{3χ+2ψ}{α-β}</span></td><td><code class="remark-inline-code">(3*χ+2*ψ)/(α-β)</code></td></tr>
+<tr><td class="num">4)</td><td><span class="tex">2\,\text{ημ}ψ</span></td><td><code class="remark-inline-code">2*ΗΜ(ψ)</code></td></tr>
+<tr><td class="num">5)</td><td><span class="tex">2+3χ+\dfrac{3}{ψ}</span></td><td><code class="remark-inline-code">2+3*χ+3/ψ</code></td></tr>
+</table>
+<table class="math-solutions">
+<tr><td class="num">6)</td><td><span class="tex">2\,\dfrac{2χ+3}{2*ψ}</span></td><td><code class="remark-inline-code">2*(2*χ+3)/(2*ψ)</code></td></tr>
+<tr><td class="num">7)</td><td><span class="tex">\dfrac{9}{8+χ}+\sqrt{β+8}</span></td><td><code class="remark-inline-code">9/(8+χ)+Τ_Ρ(β+8)</code></td></tr>
+<tr><td class="num">8)</td><td><span class="tex">\dfrac{χ+ψ}{\sqrt{7+χ}}</span></td><td><code class="remark-inline-code">(χ+ψ)/Τ_Ρ(7+χ)</code></td></tr>
+<tr><td class="num">9)</td><td><span class="tex">\lvert α\rvert+\dfrac{χ+9}{10}\,α</span></td><td><code class="remark-inline-code">Α_Τ(α)+(χ+9)/10*α</code></td></tr>
+<tr><td class="num">10)</td><td><span class="tex">\sqrt{α^2+β^2}</span></td><td><code class="remark-inline-code">Τ_Ρ(α^2+β^2)</code></td></tr>
+</table>
+</div>
+
+.footnote[
+  [ΑΕΠΠ - Παράρτημα Α - Οδηγίες Μελέτης Μαθητή, §1.5, σελ.13](books/22-0278.pdf#page=14)
+]
+
+???
+Στο βιβλίο η 10η έκφραση γράφεται με b (λατινικό), ενώ η λύση με β. Εδώ γράφουμε β και στα δύο.
+
+---
+
 ### Παραδείγματα (Θέματα Πανελλαδικών)
 
 - [2005 / Θέμα 1ο - Δ][themata_2005]
@@ -1035,27 +1086,6 @@ y <- 2^x   !Το y πρέπει να δηλωθεί στις πραγματικ�
   - Αριθμητική έκφραση σε ΓΛΩΣΣΑ
 - [2025 επαν. / Θέμα Α2][themata_epan_2025] ([Λύσεις][lyseis_epan_2025])
   - Αριθμητική έκφραση σε ΓΛΩΣΣΑ
-
----
-
-### Παραδείγματα (Ασπρο βιβλίο Οδηγός)
-
-<img width="948" height="192" alt="image" src="https://github.com/user-attachments/assets/36052910-9c94-457a-ab40-262daca487b1" />
-
-.footnote[
-  [ΑΕΠΠ - Βιβλίο Οδηγός, §2.1, σελ.131](books/22-0259.pdf#page=10)
-]
-
----
-
-### Παραδείγματα (Ασπρο βιβλίο Οδηγός)
-
-Λύσεις:
-<img width="958" height="576" alt="image" src="https://github.com/user-attachments/assets/60d42fc3-21e1-404a-ac00-e1e6d057c90c" />
-
-.footnote[
-  [ΑΕΠΠ - Βιβλίο Οδηγός, §2.1, σελ.131](books/22-0259.pdf#page=10)
-]
 
 ---
 layout: true

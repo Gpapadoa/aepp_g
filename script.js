@@ -24,6 +24,8 @@ $(function() {
 
 			drawFlowcharts($current_slide);
 
+			renderMath($current_slide);
+
 			buildContentsList(slideshow, $current_slide);
 
 
@@ -35,6 +37,15 @@ $(function() {
 	registerServiceWorker();
 
 });
+
+// Μαθηματικές εκφράσεις: <span class="tex">\dfrac{α}{β}</span> (σύνταξη LaTeX, με KaTeX)
+function renderMath($slide) {
+	if (typeof katex === 'undefined') { return; }
+	$slide.find('.tex:not(.tex-done)').each(function () {
+		katex.render(this.textContent, this, { throwOnError: false, displayMode: false });
+		$(this).addClass('tex-done');
+	});
+}
 
 function makeSlideLinksToOpenToNewTab() {
 	$('.remark-slides-area a').each(function () {

@@ -359,3 +359,57 @@ img {
 .code-small .remark-code {
 	font-size: 14px;
 }
+
+/* Μαθηματικές εκφράσεις (KaTeX) */
+.tex .katex {
+	white-space: nowrap;
+}
+
+.math-grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 22px 40px;
+	align-items: center;
+	margin: 30px 0 0 20px;
+	font-size: 22px;
+}
+
+	.math-grid > div {
+		display: flex;
+		align-items: center;
+		white-space: nowrap;
+	}
+
+.math-grid .num, .math-solutions .num {
+	color: #888;
+	font-size: 16px;
+	margin-right: 10px;
+	min-width: 26px;
+}
+
+.math-solutions-wrap {
+	display: flex;
+	gap: 24px;
+	margin-top: 10px;
+}
+
+.math-solutions {
+	border-collapse: collapse;
+	border: none;
+	flex: 1;
+}
+
+	.math-solutions td {
+		padding: 6px 6px;
+		border: none;
+		border-bottom: 1px solid #e5e5e5;
+		text-align: left;
+		vertical-align: middle;
+		font-size: 19px;
+	}
+
+	.math-solutions .remark-inline-code {
+		font-size: 15px;
+		white-space: nowrap;
+	}
+
