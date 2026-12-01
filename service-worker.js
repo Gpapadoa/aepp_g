@@ -99,7 +99,7 @@ self.addEventListener("fetch", function(event) {
            Read more:
            https://ponyfoo.com/articles/progressive-networking-serviceworker
         */
-        var networked = fetch(event.request)
+        var networked = fetch(event.request.mode === 'navigate' ? event.request : new Request(event.request, { cache: 'no-cache' }))
           // We handle the network request with success and failure scenarios.
           .then(fetchedFromNetwork, unableToResolve)
           // We should catch errors on the fetchedFromNetwork handler as well.
@@ -109,7 +109,9 @@ self.addEventListener("fetch", function(event) {
            back to waiting on the network as usual.
         */
         console.log('WORKER: fetch event', cached ? '(cached)' : '(network)', event.request.url);
-        return cached || networked;
+        // Πρώτα το δίκτυο, ώστε να εμφανίζεται πάντα η τελευταία έκδοση·
+        // η cache χρησιμοποιείται μόνο όταν δεν υπάρχει σύνδεση.
+        return networked;
 
         function fetchedFromNetwork(response) {
           /* We copy the response before replying to the network request.
@@ -144,6 +146,9 @@ self.addEventListener("fetch", function(event) {
            error response.
         */
         function unableToResolve () {
+          if (cached) {
+            return cached;
+          }
           /* There's a couple of things we can do here.
              - Test the Accept header and then return one of the `offlineFundamentals`
                e.g: `return caches.match('/some/cached/image.png')`
