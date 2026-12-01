@@ -13,6 +13,8 @@ $(function() {
 		highlightStyle: 'vs'
 	});
 
+	addTeacherToolbar();
+
 	setTimeout(function() {
 		makeSlideLinksToOpenToNewTab();
 		makeSlideNumbersLinkToContents(slideshow);
@@ -37,6 +39,57 @@ $(function() {
 	registerServiceWorker();
 
 });
+
+// Μικρή μπάρα καθηγητή (πάνω στη μέση): παράθυρο προβολέα, σημειώσεις, πλήρης οθόνη.
+// Δεν εμφανίζεται στο παράθυρο του προβολέα (clone), που ανοίγει με window.opener.
+function addTeacherToolbar() {
+	if (window.opener) { return; }
+
+	var buttons = [
+		{
+			key: 'c', icon: '🖥️', text: 'Παράθυρο προβολέα',
+			title: 'Ανοίγει δεύτερο παράθυρο για τον προβολέα (ή για μοίρασμα οθόνης).\nΣύρε το στον προβολέα και πάτα F για πλήρη οθόνη.\nΑλλάζει διαφάνεια μαζί με αυτό το παράθυρο.'
+		},
+		{
+			key: 'p', icon: '📝', text: 'Σημειώσεις',
+			title: 'Εμφανίζει/κρύβει τις σημειώσεις καθηγητή σε αυτό το παράθυρο.\nΧρησιμοποίησέ το αφού ανοίξεις το «Παράθυρο προβολέα», ώστε οι μαθητές να βλέπουν μόνο τη διαφάνεια.'
+		},
+		{
+			key: 'f', icon: '⛶', text: '',
+			title: 'Πλήρης οθόνη'
+		}
+	];
+
+	var html = '<div class="teacher-toolbar">';
+	buttons.forEach(function (b) {
+		html += '<button type="button" data-key="' + b.key + '" title="' + b.title + '">' +
+			'<span class="icon">' + b.icon + '</span>' +
+			(b.text ? '<span class="label">' + b.text + '</span>' : '') +
+			'</button>';
+	});
+	html += '</div>';
+	$('body').append(html);
+
+	// Ο χειρισμός γίνεται στο document, γιατί το remark ξαναχτίζει το περιεχόμενο της σελίδας.
+	$(document).on('click', '.teacher-toolbar button', function (event) {
+		event.preventDefault();
+		event.stopPropagation();
+		this.blur();
+		pressRemarkKey($(this).attr('data-key'));
+	});
+}
+
+// Στέλνει στο remark το πλήκτρο συντόμευσης (ίδιο αποτέλεσμα με το πάτημα του πλήκτρου).
+// Το API του remark 0.14 (π.χ. createClone) δεν λειτουργεί σωστά, ενώ τα πλήκτρα ναι.
+function pressRemarkKey(key) {
+	var code = key.charCodeAt(0);
+	var event = document.createEvent('Event');
+	event.initEvent('keypress', true, true);
+	event.which = code;
+	event.keyCode = code;
+	event.charCode = code;
+	document.dispatchEvent(event);
+}
 
 // Μαθηματικές εκφράσεις: <span class="tex">\dfrac{α}{β}</span> (σύνταξη LaTeX, με KaTeX)
 function renderMath($slide) {

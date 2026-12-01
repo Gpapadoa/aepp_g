@@ -469,3 +469,47 @@ img {
 	.expr-list.compact .remark-inline-code {
 		font-size: 17px;
 	}
+
+/* Μπάρα καθηγητή (πάνω στη μέση) */
+.teacher-toolbar {
+	position: fixed;
+	top: 6px;
+	left: 50%;
+	transform: translateX(-50%);
+	z-index: 1000;
+	display: flex;
+	gap: 4px;
+	opacity: .35;
+	transition: opacity .2s;
+}
+
+	.teacher-toolbar:hover {
+		opacity: 1;
+	}
+
+	.teacher-toolbar button {
+		font-family: 'Open Sans', Arial, sans-serif;
+		font-size: 13px;
+		padding: 4px 8px;
+		border: 1px solid #bbb;
+		border-radius: 6px;
+		background: #fff;
+		color: #333;
+		cursor: pointer;
+	}
+
+		.teacher-toolbar button:hover {
+			background: #e8f5e9;
+			border-color: #2e7d32;
+		}
+
+		.teacher-toolbar button .label {
+			margin-left: 5px;
+		}
+
+@media print {
+	.teacher-toolbar {
+		display: none;
+	}
+}
+
