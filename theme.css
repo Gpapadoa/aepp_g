@@ -617,3 +617,28 @@ img {
 		border-bottom: 2px solid #999;
 	}
 
+/* Πίνακες δεδομένων σε εκφωνήσεις ασκήσεων */
+.data-table {
+	display: block;
+	margin: 8px 0;
+}
+
+	.data-table table {
+		margin: 0 auto;
+		font-size: 16px;
+		border-collapse: collapse;
+	}
+
+	.data-table th, .data-table td {
+		border: 1px solid #bbb;
+		padding: 3px 12px;
+	}
+
+	.data-table th {
+		background: #f0f0f0;
+	}
+
+.code-15 .remark-code {
+	font-size: 15px;
+	line-height: 1.25em;
+}
