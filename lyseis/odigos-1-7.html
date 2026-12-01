@@ -16,6 +16,37 @@
 	<p><a href="../books/22-0278.pdf#page=20" target="_blank">📖 Εκφωνήσεις στο βιβλίο, σελ. 19</a></p>
 </header>
 
+<section id="askisi-1">
+	<h2>Άσκηση 1</h2>
+	<p class="prompt">Ποιες από τις παρακάτω εντολές είναι σωστές, ποιες είναι λάθος και γιατί;</p>
+	<table>
+		<thead><tr><th></th><th>Εντολή</th><th></th><th>Αιτιολόγηση</th></tr></thead>
+		<tbody>
+			<tr><td class="num">1)</td><td><code>x*x &lt;- α1</code></td><td class="bad">Λάθος</td><td>Στο αριστερό μέρος πρέπει να υπάρχει όνομα μεταβλητής. Το <code>x*x</code> είναι πράξη (περιέχει το σύμβολο <code>*</code>).</td></tr>
+			<tr><td class="num">2)</td><td><code>xψ &lt;- β</code></td><td class="ok">Σωστή</td><td>Στη μεταβλητή <code>xψ</code> καταχωρίζεται η τιμή της μεταβλητής <code>β</code>.</td></tr>
+			<tr><td class="num">3)</td><td><code>ψ &lt;- 5^2+3</code></td><td class="ok">Σωστή</td><td>Στη μεταβλητή <code>ψ</code> καταχωρίζεται το αποτέλεσμα της πράξης, δηλαδή 28.</td></tr>
+			<tr><td class="num">4)</td><td><code>α &lt;- 'x &gt; 3'</code></td><td class="ok">Σωστή</td><td>Στη μεταβλητή <code>α</code> καταχωρίζεται η συμβολοσειρά <code>'x > 3'</code> (είναι μέσα σε εισαγωγικά).</td></tr>
+			<tr><td class="num">5)</td><td><code>yx &lt;- x &gt; 3</code></td><td class="ok">Σωστή</td><td>Στη μεταβλητή <code>yx</code> καταχωρίζεται η λογική τιμή της σύγκρισης (ΑΛΗΘΗΣ ή ΨΕΥΔΗΣ).</td></tr>
+			<tr><td class="num">6)</td><td><code>x+ψ β &lt;- 5</code></td><td class="bad">Λάθος</td><td>Το όνομα δεν είναι αποδεκτό: περιέχει το σύμβολο <code>+</code> και κενό.</td></tr>
+			<tr><td class="num">7)</td><td><code>3κ &lt;- α + β</code></td><td class="bad">Λάθος</td><td>Ο πρώτος χαρακτήρας του ονόματος είναι αριθμός.</td></tr>
+			<tr><td class="num">8)</td><td><code>1x &lt;- x+ψ</code></td><td class="bad">Λάθος</td><td>Ο πρώτος χαρακτήρας του ονόματος είναι αριθμός.</td></tr>
+			<tr><td class="num">9)</td><td><code>α1 &lt;- 5+x</code></td><td class="ok">Σωστή</td><td>Στη μεταβλητή <code>α1</code> καταχωρίζεται το αποτέλεσμα της πράξης <code>5+x</code>.</td></tr>
+			<tr><td class="num">10)</td><td><code>x &lt;- 'Ψευδής'</code></td><td class="ok">Σωστή</td><td>Στη μεταβλητή <code>x</code> καταχωρίζεται η συμβολοσειρά <code>'Ψευδής'</code>, όχι η λογική τιμή.</td></tr>
+			<tr><td class="num">11)</td><td><code>y &lt;- Ψευδής</code></td><td class="ok">Σωστή</td><td>Στη μεταβλητή <code>y</code> καταχωρίζεται η λογική τιμή ΨΕΥΔΗΣ.</td></tr>
+			<tr><td class="num">12)</td><td><code>Όνομα &lt;- ΜΑΡΙΑ</code></td><td class="ok">Σωστή</td><td>Χωρίς εισαγωγικά, το <code>ΜΑΡΙΑ</code> είναι όνομα μεταβλητής: στη μεταβλητή <code>Όνομα</code> καταχωρίζεται η τιμή της μεταβλητής <code>ΜΑΡΙΑ</code>.</td></tr>
+			<tr><td class="num">13)</td><td><code>Όνομα &lt;- 'ΜΑΡΙΑ'</code></td><td class="ok">Σωστή</td><td>Στη μεταβλητή <code>Όνομα</code> καταχωρίζεται η συμβολοσειρά <code>'ΜΑΡΙΑ'</code>.</td></tr>
+			<tr><td class="num">14)</td><td><code>Τιμή &lt;- '12'</code></td><td class="ok">Σωστή</td><td>Καταχωρίζεται η συμβολοσειρά <code>'12'</code> (χαρακτήρες, όχι αριθμός).</td></tr>
+			<tr><td class="num">15)</td><td><code>Τιμή &lt;- 12</code></td><td class="ok">Σωστή</td><td>Καταχωρίζεται ο ακέραιος αριθμός 12.</td></tr>
+			<tr><td class="num">16)</td><td><code>α &lt;- 3 &lt; 2*5</code></td><td class="ok">Σωστή</td><td>Πρώτα γίνεται η πράξη <code>2*5</code> και μετά η σύγκριση <code>3 < 10</code>: καταχωρίζεται η τιμή ΑΛΗΘΗΣ.</td></tr>
+			<tr><td class="num">17)</td><td><code>α&amp;β &lt;- α</code></td><td class="bad">Λάθος</td><td>Το όνομα δεν είναι αποδεκτό: περιέχει το σύμβολο <code>&</code>.</td></tr>
+			<tr><td class="num">18)</td><td><code>ΑΛΗΘΗΣ &lt;- α</code></td><td class="bad">Λάθος</td><td>Το <code>ΑΛΗΘΗΣ</code> είναι δεσμευμένη λέξη και δεν μπορεί να χρησιμοποιηθεί ως όνομα μεταβλητής.</td></tr>
+			<tr><td class="num">19)</td><td><code>x &lt;- 3*2^2+(10-6)^2</code></td><td class="ok">Σωστή</td><td>Καταχωρίζεται η τιμή <code>3*4+16</code> = 28.</td></tr>
+			<tr><td class="num">20)</td><td><code>ΕΛΕΝΗ &lt;- Χ + ψ</code></td><td class="ok">Σωστή</td><td>Στη μεταβλητή <code>ΕΛΕΝΗ</code> καταχωρίζεται το άθροισμα των μεταβλητών <code>Χ</code> και <code>ψ</code>.</td></tr>
+		</tbody>
+	</table>
+	<p class="note">Στο αριστερό μέρος της εντολής εκχώρησης υπάρχει πάντα ένα όνομα μεταβλητής, που ακολουθεί τους κανόνες ονοματολογίας, και ποτέ πράξη. Οι εντολές 14) και 15) είναι σωστές η καθεμία μόνη της, όμως στο ίδιο πρόγραμμα η <code>Τιμή</code> δεν μπορεί να πάρει και χαρακτήρες και αριθμό, γιατί έχει έναν μόνο τύπο.</p>
+</section>
+
 <section id="askisi-2">
 	<h2>Άσκηση 2</h2>
 	<p class="prompt">Να υπολογιστούν οι τιμές των παρακάτω αριθμητικών εκφράσεων.</p>

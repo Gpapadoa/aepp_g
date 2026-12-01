@@ -1153,6 +1153,51 @@ x <- x + 1
 
 ---
 
+### Λυμένα παραδείγματα (Άσπρο βιβλίο Οδηγός)
+
+Βλέπε **Οδηγό, §1.6 «Βασικές εντολές», σελ. 16**: Παράδειγμα 1, σωστές και λανθασμένες εντολές εκχώρησης.
+
+<a class="btn" href="books/22-0278.pdf#page=17">📖 Άνοιγμα στο βιβλίο</a>
+
+.footnote[
+  [ΑΕΠΠ - Παράρτημα Α - Οδηγίες Μελέτης Μαθητή, §1.6, σελ.16](books/22-0278.pdf#page=17)
+]
+
+---
+
+### Άλυτες ασκήσεις (Άσπρο βιβλίο Οδηγός)
+
+**Άσκηση 1.** Ποιες από τις παρακάτω εντολές είναι σωστές, ποιες είναι λάθος και γιατί; <a class="btn btn-small" href="lyseis/odigos-1-7.html#askisi-1">Λύση</a>
+
+<div class="expr-list compact">
+<div><span class="num">1)</span> <code class="remark-inline-code">x*x &lt;- α1</code></div>
+<div><span class="num">11)</span> <code class="remark-inline-code">y &lt;- Ψευδής</code></div>
+<div><span class="num">2)</span> <code class="remark-inline-code">xψ &lt;- β</code></div>
+<div><span class="num">12)</span> <code class="remark-inline-code">Όνομα &lt;- ΜΑΡΙΑ</code></div>
+<div><span class="num">3)</span> <code class="remark-inline-code">ψ &lt;- 5^2+3</code></div>
+<div><span class="num">13)</span> <code class="remark-inline-code">Όνομα &lt;- 'ΜΑΡΙΑ'</code></div>
+<div><span class="num">4)</span> <code class="remark-inline-code">α &lt;- 'x &gt; 3'</code></div>
+<div><span class="num">14)</span> <code class="remark-inline-code">Τιμή &lt;- '12'</code></div>
+<div><span class="num">5)</span> <code class="remark-inline-code">yx &lt;- x &gt; 3</code></div>
+<div><span class="num">15)</span> <code class="remark-inline-code">Τιμή &lt;- 12</code></div>
+<div><span class="num">6)</span> <code class="remark-inline-code">x+ψ β &lt;- 5</code></div>
+<div><span class="num">16)</span> <code class="remark-inline-code">α &lt;- 3 &lt; 2*5</code></div>
+<div><span class="num">7)</span> <code class="remark-inline-code">3κ &lt;- α + β</code></div>
+<div><span class="num">17)</span> <code class="remark-inline-code">α&amp;β &lt;- α</code></div>
+<div><span class="num">8)</span> <code class="remark-inline-code">1x &lt;- x+ψ</code></div>
+<div><span class="num">18)</span> <code class="remark-inline-code">ΑΛΗΘΗΣ &lt;- α</code></div>
+<div><span class="num">9)</span> <code class="remark-inline-code">α1 &lt;- 5+x</code></div>
+<div><span class="num">19)</span> <code class="remark-inline-code">x &lt;- 3*2^2+(10-6)^2</code></div>
+<div><span class="num">10)</span> <code class="remark-inline-code">x &lt;- 'Ψευδής'</code></div>
+<div><span class="num">20)</span> <code class="remark-inline-code">ΕΛΕΝΗ &lt;- Χ + ψ</code></div>
+</div>
+
+.footnote[
+  [ΑΕΠΠ - Παράρτημα Α - Οδηγίες Μελέτης Μαθητή, §1.7, σελ.19](books/22-0278.pdf#page=20)
+]
+
+---
+
 ### Παραδείγματα (Θέματα Πανελλαδικών)
 
 - [2009 / Θέμα 1ο - Β.2][themata_2009] ([Λύσεις][lyseis_2009])

@@ -461,3 +461,11 @@ img {
 		vertical-align: middle;
 	}
 
+.expr-list.compact {
+	gap: 6px 40px;
+	margin-top: 16px;
+}
+
+	.expr-list.compact .remark-inline-code {
+		font-size: 17px;
+	}

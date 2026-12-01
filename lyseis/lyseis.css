@@ -98,3 +98,16 @@ code {
 .tex {
 	font-size: 18px;
 }
+
+td.ok, td.bad {
+	font-weight: bold;
+	white-space: nowrap;
+}
+
+td.ok {
+	color: #2e7d32;
+}
+
+td.bad {
+	color: #c62828;
+}
