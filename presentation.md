@@ -1020,22 +1020,11 @@ y <- 2^x   !Το y πρέπει να δηλωθεί στις πραγματικ�
 
 ---
 
-### Παραδείγματα (Άσπρο βιβλίο Οδηγός)
+### Λυμένα παραδείγματα (Άσπρο βιβλίο Οδηγός)
 
-Να γραφούν οι παρακάτω αριθμητικές εκφράσεις σε «ΓΛΩΣΣΑ», λαμβάνοντας υπόψη τη σειρά προτεραιότητας εκτέλεσης των πράξεων:
+Βλέπε **Οδηγό, §1.5 «Αριθμητικές Εκφράσεις», σελ. 13**: Παραδείγματα 1–10, γραφή μαθηματικών εκφράσεων σε «ΓΛΩΣΣΑ».
 
-<div class="math-grid">
-<div><span class="num">1)</span> <span class="tex">α+10</span></div>
-<div><span class="num">2)</span> <span class="tex">1/2α^3</span></div>
-<div><span class="num">3)</span> <span class="tex">\dfrac{3χ+2ψ}{α-β}</span></div>
-<div><span class="num">4)</span> <span class="tex">2\,\text{ημ}ψ</span></div>
-<div><span class="num">5)</span> <span class="tex">2+3χ+\dfrac{3}{ψ}</span></div>
-<div><span class="num">6)</span> <span class="tex">2\,\dfrac{2χ+3}{2*ψ}</span></div>
-<div><span class="num">7)</span> <span class="tex">\dfrac{9}{8+χ}+\sqrt{β+8}</span></div>
-<div><span class="num">8)</span> <span class="tex">\dfrac{χ+ψ}{\sqrt{7+χ}}</span></div>
-<div><span class="num">9)</span> <span class="tex">\lvert α\rvert+\dfrac{χ+9}{10}\,α</span></div>
-<div><span class="num">10)</span> <span class="tex">\sqrt{α^2+β^2}</span></div>
-</div>
+<a class="btn" href="books/22-0278.pdf#page=14">📖 Άνοιγμα στο βιβλίο</a>
 
 .footnote[
   [ΑΕΠΠ - Παράρτημα Α - Οδηγίες Μελέτης Μαθητή, §1.5, σελ.13](books/22-0278.pdf#page=14)
@@ -1043,31 +1032,42 @@ y <- 2^x   !Το y πρέπει να δηλωθεί στις πραγματικ�
 
 ---
 
-### Παραδείγματα (Άσπρο βιβλίο Οδηγός) - Λύση
+### Άλυτες ασκήσεις (Άσπρο βιβλίο Οδηγός)
 
-<div class="math-solutions-wrap">
-<table class="math-solutions">
-<tr><td class="num">1)</td><td><span class="tex">α+10</span></td><td><code class="remark-inline-code">α+10</code></td></tr>
-<tr><td class="num">2)</td><td><span class="tex">1/2α^3</span></td><td><code class="remark-inline-code">1/2*α^3</code></td></tr>
-<tr><td class="num">3)</td><td><span class="tex">\dfrac{3χ+2ψ}{α-β}</span></td><td><code class="remark-inline-code">(3*χ+2*ψ)/(α-β)</code></td></tr>
-<tr><td class="num">4)</td><td><span class="tex">2\,\text{ημ}ψ</span></td><td><code class="remark-inline-code">2*ΗΜ(ψ)</code></td></tr>
-<tr><td class="num">5)</td><td><span class="tex">2+3χ+\dfrac{3}{ψ}</span></td><td><code class="remark-inline-code">2+3*χ+3/ψ</code></td></tr>
-</table>
-<table class="math-solutions">
-<tr><td class="num">6)</td><td><span class="tex">2\,\dfrac{2χ+3}{2*ψ}</span></td><td><code class="remark-inline-code">2*(2*χ+3)/(2*ψ)</code></td></tr>
-<tr><td class="num">7)</td><td><span class="tex">\dfrac{9}{8+χ}+\sqrt{β+8}</span></td><td><code class="remark-inline-code">9/(8+χ)+Τ_Ρ(β+8)</code></td></tr>
-<tr><td class="num">8)</td><td><span class="tex">\dfrac{χ+ψ}{\sqrt{7+χ}}</span></td><td><code class="remark-inline-code">(χ+ψ)/Τ_Ρ(7+χ)</code></td></tr>
-<tr><td class="num">9)</td><td><span class="tex">\lvert α\rvert+\dfrac{χ+9}{10}\,α</span></td><td><code class="remark-inline-code">Α_Τ(α)+(χ+9)/10*α</code></td></tr>
-<tr><td class="num">10)</td><td><span class="tex">\sqrt{α^2+β^2}</span></td><td><code class="remark-inline-code">Τ_Ρ(α^2+β^2)</code></td></tr>
-</table>
+**Άσκηση 2.** Να υπολογιστούν οι τιμές των παρακάτω αριθμητικών εκφράσεων: <a class="btn btn-small" href="lyseis/odigos-1-7.html#askisi-2">Λύση</a>
+
+<div class="expr-list">
+<div><span class="num">1)</span> <code class="remark-inline-code">(3^2+Τ_Ρ(9))/2</code></div>
+<div><span class="num">2)</span> <code class="remark-inline-code">Α_Τ(10-5^2)+7</code></div>
+<div><span class="num">3)</span> <code class="remark-inline-code">3 mod 2+5^2-2 div 3</code></div>
+<div><span class="num">4)</span> <code class="remark-inline-code">(3*2 div 2) mod 5</code></div>
+<div><span class="num">5)</span> <code class="remark-inline-code">Τ_Ρ(3^2+4^2)/(2+1)</code></div>
+<div><span class="num">6)</span> <code class="remark-inline-code">7/2+6</code></div>
+<div><span class="num">7)</span> <code class="remark-inline-code">(7+6)/2</code></div>
 </div>
 
 .footnote[
-  [ΑΕΠΠ - Παράρτημα Α - Οδηγίες Μελέτης Μαθητή, §1.5, σελ.13](books/22-0278.pdf#page=14)
+  [ΑΕΠΠ - Παράρτημα Α - Οδηγίες Μελέτης Μαθητή, §1.7, σελ.19](books/22-0278.pdf#page=20)
 ]
 
-???
-Στο βιβλίο η 10η έκφραση γράφεται με b (λατινικό), ενώ η λύση με β. Εδώ γράφουμε β και στα δύο.
+---
+
+### Άλυτες ασκήσεις (Άσπρο βιβλίο Οδηγός)
+
+**Άσκηση 3.** Να γράψετε τις παρακάτω μαθηματικές εκφράσεις σε «ΓΛΩΣΣΑ»: <a class="btn btn-small" href="lyseis/odigos-1-7.html#askisi-3">Λύση</a>
+
+<div class="math-grid cols-3">
+<div><span class="num">1)</span> <span class="tex">\dfrac{χ^2+ψ^2}{2}</span></div>
+<div><span class="num">2)</span> <span class="tex">5β+\dfrac{2α+β^2}{α+β}</span></div>
+<div><span class="num">3)</span> <span class="tex">\sqrt{χ+ψ}-\dfrac{4}{3+χ}</span></div>
+<div><span class="num">4)</span> <span class="tex">\sqrt{\dfrac{χ}{7}}+5</span></div>
+<div><span class="num">5)</span> <span class="tex">\sqrt{\dfrac{χ+5}{ψ}}+\lvert α+β\rvert</span></div>
+<div><span class="num">6)</span> <span class="tex">α^2+\dfrac{3+\sqrt{χ}}{\sqrt{4+ψ^2}}</span></div>
+</div>
+
+.footnote[
+  [ΑΕΠΠ - Παράρτημα Α - Οδηγίες Μελέτης Μαθητή, §1.7, σελ.19](books/22-0278.pdf#page=20)
+]
 
 ---
 

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Λύσεις - Οδηγός §1.7 Μη λυμένες ασκήσεις</title>
+	<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+	<link rel="stylesheet" href="lyseis.css">
+	<script src="../vendor/katex/katex.min.js"></script>
+</head>
+<body>
+
+<header>
+	<p class="crumb">Πληροφορική Γ΄ Λυκείου · Άσπρο βιβλίο Οδηγός (Παράρτημα Α)</p>
+	<h1>§1.7 Μη λυμένες ασκήσεις: Λύσεις</h1>
+	<p><a href="../books/22-0278.pdf#page=20" target="_blank">📖 Εκφωνήσεις στο βιβλίο, σελ. 19</a></p>
+</header>
+
+<section id="askisi-2">
+	<h2>Άσκηση 2</h2>
+	<p class="prompt">Να υπολογιστούν οι τιμές των παρακάτω αριθμητικών εκφράσεων.</p>
+	<p class="hint">Ιεραρχία: πρώτα οι παρενθέσεις και οι συναρτήσεις, μετά <code>^</code>, μετά <code>*</code> <code>/</code> <code>div</code> <code>mod</code>, και τέλος <code>+</code> <code>-</code>. Οι πράξεις ίδιας ιεραρχίας εκτελούνται από αριστερά προς τα δεξιά.</p>
+	<table>
+		<thead><tr><th></th><th>Έκφραση</th><th>Βήματα</th><th>Τιμή</th></tr></thead>
+		<tbody>
+			<tr><td class="num">1)</td><td><code>(3^2+Τ_Ρ(9))/2</code></td><td><code>(9+3)/2</code> → <code>12/2</code></td><td class="res">6</td></tr>
+			<tr><td class="num">2)</td><td><code>Α_Τ(10-5^2)+7</code></td><td><code>Α_Τ(10-25)+7</code> → <code>Α_Τ(-15)+7</code> → <code>15+7</code></td><td class="res">22</td></tr>
+			<tr><td class="num">3)</td><td><code>3 mod 2+5^2-2 div 3</code></td><td><code>3 mod 2+25-2 div 3</code> → <code>1+25-0</code></td><td class="res">26</td></tr>
+			<tr><td class="num">4)</td><td><code>(3*2 div 2) mod 5</code></td><td><code>(6 div 2) mod 5</code> → <code>3 mod 5</code></td><td class="res">3</td></tr>
+			<tr><td class="num">5)</td><td><code>Τ_Ρ(3^2+4^2)/(2+1)</code></td><td><code>Τ_Ρ(9+16)/3</code> → <code>Τ_Ρ(25)/3</code> → <code>5/3</code></td><td class="res">1.666…</td></tr>
+			<tr><td class="num">6)</td><td><code>7/2+6</code></td><td><code>3.5+6</code></td><td class="res">9.5</td></tr>
+			<tr><td class="num">7)</td><td><code>(7+6)/2</code></td><td><code>13/2</code></td><td class="res">6.5</td></tr>
+		</tbody>
+	</table>
+	<p class="note">Προσοχή στο 4): τα <code>*</code> και <code>div</code> έχουν την ίδια ιεραρχία, οπότε εκτελείται πρώτα το <code>3*2</code> (αριστερά) και μετά το <code>div 2</code>.
+	Στο 1) και στο 5) το αποτέλεσμα είναι πραγματικός αριθμός, γιατί η <code>Τ_Ρ</code> και ο τελεστής <code>/</code> δίνουν πάντα πραγματικό.</p>
+</section>
+
+<section id="askisi-3">
+	<h2>Άσκηση 3</h2>
+	<p class="prompt">Να γράψετε τις παρακάτω μαθηματικές εκφράσεις σε «ΓΛΩΣΣΑ».</p>
+	<table>
+		<thead><tr><th></th><th>Μαθηματική έκφραση</th><th>«ΓΛΩΣΣΑ»</th></tr></thead>
+		<tbody>
+			<tr><td class="num">1)</td><td><span class="tex">\dfrac{χ^2+ψ^2}{2}</span></td><td><code>(χ^2+ψ^2)/2</code></td></tr>
+			<tr><td class="num">2)</td><td><span class="tex">5β+\dfrac{2α+β^2}{α+β}</span></td><td><code>5*β+(2*α+β^2)/(α+β)</code></td></tr>
+			<tr><td class="num">3)</td><td><span class="tex">\sqrt{χ+ψ}-\dfrac{4}{3+χ}</span></td><td><code>Τ_Ρ(χ+ψ)-4/(3+χ)</code></td></tr>
+			<tr><td class="num">4)</td><td><span class="tex">\sqrt{\dfrac{χ}{7}}+5</span></td><td><code>Τ_Ρ(χ/7)+5</code></td></tr>
+			<tr><td class="num">5)</td><td><span class="tex">\sqrt{\dfrac{χ+5}{ψ}}+\lvert α+β\rvert</span></td><td><code>Τ_Ρ((χ+5)/ψ)+Α_Τ(α+β)</code></td></tr>
+			<tr><td class="num">6)</td><td><span class="tex">α^2+\dfrac{3+\sqrt{χ}}{\sqrt{4+ψ^2}}</span></td><td><code>α^2+(3+Τ_Ρ(χ))/Τ_Ρ(4+ψ^2)</code></td></tr>
+		</tbody>
+	</table>
+	<p class="note">Οι αριθμητές και οι παρονομαστές με περισσότερους από έναν όρους μπαίνουν σε παρένθεση. Ο πολλαπλασιασμός γράφεται πάντα με <code>*</code> (π.χ. <code>5*β</code>, όχι <code>5β</code>).</p>
+</section>
+
+<script>
+	document.querySelectorAll('.tex').forEach(function (el) {
+		katex.render(el.textContent, el, { throwOnError: false });
+	});
+</script>
+</body>
+</html>

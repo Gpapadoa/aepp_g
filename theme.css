@@ -413,3 +413,51 @@ img {
 		white-space: nowrap;
 	}
 
+.math-grid.cols-3 {
+	grid-template-columns: 1fr 1fr 1fr;
+	gap: 40px 20px;
+}
+
+.expr-list {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 14px 40px;
+	margin: 30px 0 0 20px;
+}
+
+	.expr-list .num {
+		color: #888;
+		font-size: 16px;
+		display: inline-block;
+		min-width: 26px;
+	}
+
+	.expr-list .remark-inline-code {
+		font-size: 20px;
+	}
+
+/* Κουμπιά-σύνδεσμοι (βιβλίο, λύσεις) */
+.remark-slide-content a.btn {
+	display: inline-block;
+	padding: 6px 16px;
+	margin: 6px 0;
+	border-radius: 6px;
+	background: #2e7d32;
+	color: #fff !important;
+	text-decoration: none;
+	font-size: 16px;
+	font-weight: bold;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, .25);
+}
+
+	.remark-slide-content a.btn:hover {
+		background: #1b5e20;
+	}
+
+	.remark-slide-content a.btn.btn-small {
+		padding: 2px 12px;
+		margin: 0 0 0 8px;
+		font-size: 14px;
+		vertical-align: middle;
+	}
+
