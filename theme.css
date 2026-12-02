@@ -434,6 +434,7 @@ img {
 
 	.expr-list .remark-inline-code {
 		font-size: 18px;
+		white-space: nowrap;
 	}
 
 /* Κουμπιά-σύνδεσμοι (βιβλίο, λύσεις) */
@@ -462,8 +463,9 @@ img {
 	}
 
 .expr-list.compact {
-	gap: 6px 40px;
+	gap: 6px 24px;
 	margin-top: 16px;
+	margin-left: 0;
 }
 
 	.expr-list.compact .remark-inline-code {
